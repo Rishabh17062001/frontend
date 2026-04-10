@@ -3,7 +3,7 @@ import axios from "axios";
 import TaskColumn from "./TaskColumn";
 import "./App.css";
 
-const API = "http://localhost:5000/tasks";
+const API = "https://kanban-board-70ol.onrender.com/tasks";
 
 function App() {
   const [tasks, setTasks] = useState([]);
